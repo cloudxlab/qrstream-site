@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>QRStream – Files via QR Codes</title>
+<meta name="description" content="QRStream sends and receives files as streams of QR codes, between phones and computers. Offline by design: no internet permission, no accounts, no tracking. Compatible with the open-source qrstream tool.">
+<meta name="theme-color" content="#F7F8FA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1116" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://qrstream.io/">
+<meta property="og:title" content="QRStream – Files via QR Codes">
+<meta property="og:description" content="Move files with nothing but a screen and a camera. Offline, no accounts, no tracking.">
+<meta property="og:image" content="https://qrstream.io/img/og.png">
+<meta property="og:url" content="https://qrstream.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/icon-512.png" alt="">QRStream</a>
+    <nav class="nav">
+      <a href="#how" class="hide-sm">How it works</a>
+      <a href="#privacy">Privacy</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">File transfer for Android</p>
+        <h1>Move files with a screen and a camera.</h1>
+        <p class="lede">QRStream turns any file into a stream of QR codes and back again. No network, no cables, no accounts. It works with the open-source <code>qrstream</code> tool, so files move between phones and computers in both directions.</p>
+        <div class="ctas">
+          <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.cloudxlab.qrstream">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.38.38 0 00-.66-.38l-1.86 3.22a11.4 11.4 0 00-9.84 0L5.22 5.92a.38.38 0 00-.66.38L6.4 9.48A10.8 10.8 0 001 18h22a10.8 10.8 0 00-5.4-8.52zM7 15.25a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5zm10 0a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5z"/></svg>
+            Get it on Google Play
+          </a>
+          <a class="btn ghost" href="#how">How it works</a>
+        </div>
+        <p class="note">Free. No internet permission, no ads, no tracking.</p>
+      </div>
+      <div class="phones" aria-hidden="true">
+        <div class="phone back"><img src="img/receiving.jpg" alt="" width="1080" height="1920"></div>
+        <div class="phone front"><img src="img/home.jpg" alt="" width="1080" height="1920"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Everything rebuilt, byte for byte.</h2>
+        <p>Codes can arrive out of order, twice, or not at all. Fountain codes fill the gaps, so the receiver just keeps watching until the file is complete.</p>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 012-2h2M17 3h2a2 2 0 012 2v2M21 17v2a2 2 0 01-2 2h-2M7 21H5a2 2 0 01-2-2v-2"/><circle cx="12" cy="12" r="3.5"/></svg></div>
+          <h3>Receive</h3>
+          <ul>
+            <li>Point the camera at a QR stream on another screen, or import a video that contains one.</li>
+            <li>Live progress shows exactly what is still needed.</li>
+            <li>If the camera misses codes, the app catches up from its own recording.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM18 18h3v3h-3z"/></svg></div>
+          <h3>Send</h3>
+          <ul>
+            <li>Stream any file, or a whole folder (zipped automatically), as QR codes on your screen.</li>
+            <li>Choose density and speed to suit the receiving camera.</li>
+            <li>Fresh recovery codes keep coming until the receiver is done.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V7z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div>
+          <h3>Verify</h3>
+          <ul>
+            <li>Check every file with MD5 and SHA-256, or compare against an expected checksum.</li>
+            <li>Verify and extract ZIP archives.</li>
+            <li>Rename, save, share, preview, or open with other apps.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>How it works</h2>
+        <p>Phone to phone, or between a phone and a computer running <code>qrstream</code>.</p>
+      </div>
+      <div class="steps">
+        <div class="card"><h3>Pick a file</h3><p>On the sending phone, tap <b>Send a file or folder</b>. On a computer, run <code>qrstream encode file.zip --display</code>.</p></div>
+        <div class="card"><h3>Point the camera</h3><p>On the receiving phone, tap <b>Capture with camera</b> and aim at the screen. Or import a recorded video.</p></div>
+        <div class="card"><h3>Done</h3><p>The original file is rebuilt on the device, offline, and checked against its hash.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="shots">
+        <figure><img src="img/home.jpg" alt="Home screen with Receive, Send and Received files" width="1080" height="1920" loading="lazy"><figcaption>Home</figcaption></figure>
+        <figure><img src="img/receiving.jpg" alt="Receiving a file, with live progress" width="1080" height="1920" loading="lazy"><figcaption>Receiving</figcaption></figure>
+        <figure><img src="img/received-file.jpg" alt="A received file with its checksums" width="1080" height="1920" loading="lazy"><figcaption>Received file</figcaption></figure>
+        <figure><img src="img/send.jpg" alt="Send settings: density and speed" width="1080" height="1920" loading="lazy"><figcaption>Send</figcaption></figure>
+        <figure><img src="img/guide.jpg" alt="Built-in guide to the qrstream command-line tool" width="1080" height="1920" loading="lazy"><figcaption>Built-in guide</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <div class="wrap split">
+      <div>
+        <h2>Private by design.</h2>
+        <p>QRStream has no internet permission, so Android won't let it go online. There are no accounts, ads, analytics or trackers. Your files stay on your device unless you save or share them.</p>
+        <p><a href="privacy.html">Read the privacy policy</a></p>
+      </div>
+      <div class="card">
+        <h3>Use it with a computer</h3>
+        <p style="margin-bottom:12px">Install the open-source <code>qrstream</code> tool, then encode or decode in one command:</p>
+        <pre>python3 -m pip install qrstream
+qrstream encode project.zip --display
+qrstream decode recording.mp4 -o project.zip</pre>
+        <p>Works with qrstream 0.10.6 (RaptorQ and LT streams). The app's built-in guide has the full set of commands.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 CloudxLab. QRStream is an independent app and is not affiliated with the qrstream authors.</p>
+    <nav><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
+  </div>
+</footer>
+
+</body>
+</html>

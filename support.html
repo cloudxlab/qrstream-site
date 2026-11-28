@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>QRStream Support</title>
+<meta name="description" content="Help with QRStream: capturing QR streams, sending files, using the qrstream command-line tool, and getting in touch.">
+<meta name="theme-color" content="#F7F8FA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1116" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://qrstream.io/support.html">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/icon-512.png" alt="">QRStream</a>
+    <nav class="nav">
+      <a href="./#how" class="hide-sm">How it works</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="support.html" aria-current="page">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main class="prose">
+  <h1>Support</h1>
+  <p class="meta">Answers to common questions. The app also has a built-in guide on its home screen.</p>
+
+  <h2>Receiving</h2>
+  <details>
+    <summary>The camera finds codes but progress is slow.</summary>
+    <p>Hold the phone steady, fill most of the frame with the QR code, and avoid glare on the sending screen. On the
+    sender, lower the density or speed. You don't need to catch every code: fresh recovery codes keep arriving until
+    the file is complete.</p>
+  </details>
+  <details>
+    <summary>Codes keep showing as "other stream".</summary>
+    <p>Another qrstream video was captured first. Close the current session and start a new one.</p>
+  </details>
+  <details>
+    <summary>Can I decode a video I already recorded?</summary>
+    <p>Yes. Tap <b>Import a video</b> and pick an MP4 or MOV file: one produced by <code>qrstream encode</code>, or a
+    screen or camera recording of a stream.</p>
+  </details>
+  <details>
+    <summary>How do I know the file is intact?</summary>
+    <p>Every file is rebuilt byte for byte. Open it in <b>Received files</b> to see its MD5 and SHA-256, compare against
+    an expected checksum, or verify a ZIP archive.</p>
+  </details>
+
+  <h2>Sending</h2>
+  <details>
+    <summary>Can I send a folder?</summary>
+    <p>Yes. Folders are zipped automatically before streaming. The receiver can extract the ZIP in the app.</p>
+  </details>
+  <details>
+    <summary>Which density and speed should I choose?</summary>
+    <p>Start with the defaults. If the receiving camera struggles, lower the density (bigger squares) or the speed. A
+    good camera in good light can handle more.</p>
+  </details>
+
+  <h2>Using a computer</h2>
+  <p>Install the open-source <code>qrstream</code> tool (Python 3):</p>
+  <pre>python3 -m pip install qrstream
+qrstream --version</pre>
+  <p>Send a file from the computer to the phone:</p>
+  <pre>qrstream encode project.zip --display</pre>
+  <p>Receive on the computer: record the phone's screen while it streams, then decode the recording:</p>
+  <pre>qrstream decode recording.mp4 -o project.zip</pre>
+  <p>QRStream works with qrstream 0.10.6 (RaptorQ and LT streams). See
+  <a href="https://github.com/ddddavid-he/qrstream-enhanced">qrstream on GitHub</a> and
+  <a href="https://pypi.org/project/qrstream/">PyPI</a>. QRStream is an independent app and is not affiliated with the
+  qrstream authors.</p>
+
+  <h2>Privacy</h2>
+  <p>The app has no internet permission and collects nothing. See the <a href="privacy.html">privacy policy</a>.</p>
+
+  <h2>Contact</h2>
+  <p>Found a bug or have a question? Open an issue at
+  <a href="https://github.com/cloudxlab/qrstream-site/issues">github.com/cloudxlab/qrstream-site/issues</a>. Please
+  include your phone model and Android version.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 CloudxLab. QRStream is an independent app and is not affiliated with the qrstream authors.</p>
+    <nav><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
+  </div>
+</footer>
+
+</body>
+</html>
